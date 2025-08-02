@@ -1,0 +1,11 @@
+{
+    "appId": "com.shubham.electronapp",
+    "files": [
+        "dist-electron",
+        "dist-react"
+    ],
+    "win": {
+        "target": ["portable","msi"],
+        "icon": "src/UI/assets/icon.ico"    
+    }
+}
